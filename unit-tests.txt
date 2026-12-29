@@ -1,0 +1,25 @@
+test_bad_date (test_closecheck.Test.test_bad_date) ... ok
+test_bool (test_closecheck.Test.test_bool) ... ok
+test_cross_offset (test_closecheck.Test.test_cross_offset) ... ok
+test_currency (test_closecheck.Test.test_currency) ... ok
+test_cutoff_after (test_closecheck.Test.test_cutoff_after) ... ok
+test_cutoff_before (test_closecheck.Test.test_cutoff_before) ... ok
+test_cutoff_start (test_closecheck.Test.test_cutoff_start) ... ok
+test_duplicate (test_closecheck.Test.test_duplicate) ... ok
+test_empty_lines (test_closecheck.Test.test_empty_lines) ... ok
+test_entity (test_closecheck.Test.test_entity) ... ok
+test_float (test_closecheck.Test.test_float) ... ok
+test_ineligible_not_duplicate (test_closecheck.Test.test_ineligible_not_duplicate) ... ok
+test_invariant_permutation (test_closecheck.Test.test_invariant_permutation) ... ok
+test_missing_ref (test_closecheck.Test.test_missing_ref) ... ok
+test_multiple_reasons (test_closecheck.Test.test_multiple_reasons) ... ok
+test_noncanonical_date (test_closecheck.Test.test_noncanonical_date) ... ok
+test_overflow (test_closecheck.Test.test_overflow) ... ok
+test_pass (test_closecheck.Test.test_pass) ... ok
+test_proof_missing (test_closecheck.Test.test_proof_missing) ... ok
+test_repeat_id (test_closecheck.Test.test_repeat_id) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK

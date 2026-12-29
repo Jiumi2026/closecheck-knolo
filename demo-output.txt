@@ -1,0 +1,14 @@
+{
+  "pin": {
+    "scope": "skills",
+    "sha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+    "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7",
+    "bytes": 8824,
+    "chunks": 8
+  },
+  "rules_verified_and_cited": 4,
+  "wrong_rule_rejected": 12,
+  "tampered_image_rejected": 2,
+  "admitted": 1,
+  "held": 6
+}
