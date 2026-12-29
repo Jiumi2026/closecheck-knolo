@@ -1,0 +1,121 @@
+[
+  {
+    "id": "J1",
+    "ref": "J1",
+    "date": "2026-11-30",
+    "lines": [
+      {
+        "amount": 100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      },
+      {
+        "amount": -100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      }
+    ]
+  },
+  {
+    "id": "J2",
+    "ref": "J2",
+    "date": "2026-11-30",
+    "lines": [
+      {
+        "amount": 100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      },
+      {
+        "amount": -99,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      }
+    ]
+  },
+  {
+    "id": "J3",
+    "ref": "J3",
+    "date": "2026-11-30",
+    "lines": [
+      {
+        "amount": 99,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      },
+      {
+        "amount": -100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      }
+    ]
+  },
+  {
+    "id": "J4",
+    "ref": "DUP",
+    "date": "2026-11-30",
+    "lines": [
+      {
+        "amount": 100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      },
+      {
+        "amount": -100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      }
+    ]
+  },
+  {
+    "id": "J5",
+    "ref": "DUP",
+    "date": "2026-11-30",
+    "lines": [
+      {
+        "amount": 100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      },
+      {
+        "amount": -100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      }
+    ]
+  },
+  {
+    "id": "J6",
+    "ref": "J6",
+    "date": "2026-12-01",
+    "lines": [
+      {
+        "amount": 100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      },
+      {
+        "amount": -100,
+        "entity": "DEMO-A",
+        "currency": "USD"
+      }
+    ]
+  },
+  {
+    "id": "J7",
+    "ref": "J7",
+    "date": "2026-11-30",
+    "lines": [
+      {
+        "amount": 100,
+        "entity": "DEMO-A",
+        "currency": "EUR"
+      },
+      {
+        "amount": -100,
+        "entity": "DEMO-A",
+        "currency": "EUR"
+      }
+    ]
+  }
+]

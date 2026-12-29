@@ -1,0 +1,171 @@
+{
+  "pin": {
+    "scope": "skills",
+    "sha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+    "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7",
+    "bytes": 8824,
+    "chunks": 8
+  },
+  "verified": {
+    "ENTITY": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_c38cc3b8dd5e48d0b0b9440e",
+        "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+        "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-50a845623a8fa5558fc5cd02147ef87cfc834a04478112cd3f98c3c8a862a51c",
+        "pack": {
+          "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+          "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7"
+        }
+      },
+      "retrieved": "source: rules/close-entity/SKILL.md\nlocator: lines 5-7\n\n# CL-ENTITY\nRule CL-ENTITY: A posting may join the close only when all its lines share the requested legal entity and base currency. A wrong entity or currency must be held, not converted or silently netted. This is a fictional internal close policy; it does not claim to be an accounting standard."
+    },
+    "BALANCE": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_b7406495ac6b48aeaa12c838",
+        "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+        "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-bcbdbfd41ec803cad2798c6510dc966c710587e2d045e7054484176c5e62564f",
+        "pack": {
+          "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+          "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7"
+        }
+      },
+      "retrieved": "source: rules/close-balance/SKILL.md\nlocator: lines 5-7\n\n# CL-BALANCE\nRule CL-BALANCE: A journal is balanced only when signed integer minor units sum to zero within that journal. Check each journal independently; cross-journal offsets do not cure an imbalance. Reject non-integer or unsafe amounts."
+    },
+    "CUTOFF": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_58bcae52430445cab7f18569",
+        "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+        "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-c647bda6947fede279a9ff12a2023d7f9ab973619986292f241a4d94b7de3dc3",
+        "pack": {
+          "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+          "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7"
+        }
+      },
+      "retrieved": "source: rules/close-cutoff/SKILL.md\nlocator: lines 5-7\n\n# CL-CUTOFF\nRule CL-CUTOFF: An eligible journal must have a valid effective date in the specified inclusive reporting period. A posting outside that period must be held; invalid dates must be rejected. A date alone does not establish the true date of economic activity."
+    },
+    "DUPLICATE": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_15f72f5c242346938656f287",
+        "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+        "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-5a06618c6aa3737d02d7f8eb6e80d4b2f44658d20375438876c772f597d7bdf0",
+        "pack": {
+          "byteSha256": "184d3e229107ad08af47d27a1e8502fd0958928642169eba36d2168560129575",
+          "stateRoot": "sha256-bf6c0879d2c3ea622c24f1c15f9a5d0d180a4ba45643235fdb9fc59be5d9b8c7"
+        }
+      },
+      "retrieved": "source: rules/close-duplicate/SKILL.md\nlocator: lines 5-7\n\n# CL-DUPLICATE\nRule CL-DUPLICATE: An external reference already present in an eligible journal requires holding every eligible journal sharing that reference for review. Duplicate lines within the same journal are not a duplicate journal. Do not silently delete either journal."
+    }
+  },
+  "decisions": [
+    {
+      "id": "J1",
+      "ref": "J1",
+      "reasons": [],
+      "net": 0,
+      "status": "ADMIT"
+    },
+    {
+      "id": "J2",
+      "ref": "J2",
+      "reasons": [
+        "BALANCE"
+      ],
+      "net": 1,
+      "status": "HOLD"
+    },
+    {
+      "id": "J3",
+      "ref": "J3",
+      "reasons": [
+        "BALANCE"
+      ],
+      "net": -1,
+      "status": "HOLD"
+    },
+    {
+      "id": "J4",
+      "ref": "DUP",
+      "reasons": [
+        "DUPLICATE"
+      ],
+      "net": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "J5",
+      "ref": "DUP",
+      "reasons": [
+        "DUPLICATE"
+      ],
+      "net": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "J6",
+      "ref": "J6",
+      "reasons": [
+        "CUTOFF"
+      ],
+      "net": 0,
+      "status": "HOLD"
+    },
+    {
+      "id": "J7",
+      "ref": "J7",
+      "reasons": [
+        "ENTITY"
+      ],
+      "net": 0,
+      "status": "HOLD"
+    }
+  ],
+  "negative_controls": {
+    "cross_rule_mismatches": 12,
+    "altered_image_rejected": 2
+  },
+  "scope": "Synthetic-only internal policy. Receipt proves retrieval integrity, not financial truth."
+}
